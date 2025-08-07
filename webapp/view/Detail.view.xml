@@ -1,0 +1,22 @@
+<mvc:View
+  controllerName="btp.routingnavigation.controller.Detail"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m">
+  
+  <Page id="detailPage" title="Product Details" showNavButton="true" navButtonPress="onNavBack">
+    <VBox class="sapUiSmallMargin">
+      <Text text="Product Name:" />
+      <Text text="{Products>ProductName}" />
+
+      <Text text="Quantity Per Unit:" />
+      <Text text="{Products>QuantityPerUnit}" />
+
+      <Text text="Unit Price:" />
+      <Text text="{Products>UnitPrice}" />
+
+      <Text text="Units In Stock:" />
+      <Text text="{Products>UnitsInStock}" />
+    </VBox>
+  </Page>
+
+</mvc:View>

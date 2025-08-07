@@ -1,0 +1,6 @@
+<mvc:View controllerName="btp.routingnavigation.controller.App"
+    displayBlock="true"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <SplitApp id="demoSplit"></SplitApp>
+</mvc:View>

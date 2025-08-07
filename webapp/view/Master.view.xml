@@ -1,0 +1,50 @@
+<mvc:View controllerName="btp.routingnavigation.controller.Master"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:form="sap.ui.layout.form"
+    xmlns:custom="http://schemas.sap.com/sapui5/extension/sap.ui.core.CustomData/1">
+    <Page id="masterPage" title="{i18n>title}"  showNavButton="true"
+                    navButtonPress=".onPressMasterBack">
+                     <List  
+                        items="{Products>/}"
+                        itemPress=".onItemSelected">
+                        <items>
+                            <StandardListItem title="{Products>ProductName}" type="Navigation" custom:to="detail" />
+                        </items>
+                    </List>
+     <!-- <SplitApp
+            id="SplitAppDemo"
+            initialDetail="detail"
+            initialMaster="master">
+
+            <detailPages>
+                <Page
+                    id="productDetailsPanel"
+                    title="Product Details"
+                    backgroundDesign="Solid">
+
+                   
+                </Page>
+            </detailPages>
+
+            <masterPages>
+                <Page
+                    id="masterpage"
+                    title="Product"
+                    backgroundDesign="List"
+                    showNavButton="true"
+                    navButtonPress=".onPressMasterBack">
+
+                    <List  
+                        items="{Products>/}"
+                        itemPress=".onItemSelected">
+                        <items>
+                            <StandardListItem title="{Products>ProductName}" type="Navigation" custom:to="detail" />
+                        </items>
+                    </List>
+                </Page>
+            </masterPages>
+
+        </SplitApp> -->
+    </Page>
+</mvc:View>
